@@ -77,4 +77,4 @@ Todo el trabajo se realizó en un **laboratorio aislado y autorizado** (redes ho
 
 ---
 
-<p align="center">Hecho por <a href="https://github.com/URANIO540">uranio540</a> · eJPT ☢️</p>
+<p align="center">Hecho por <a href="https://github.com/URANIO540">uranio540</a> ☢️</p>
