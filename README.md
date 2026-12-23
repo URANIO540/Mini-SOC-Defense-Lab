@@ -69,7 +69,7 @@ Recon (Nmap → HTTP en DVWA) → **SQL Injection** (`1' OR '1'='1` para bypass 
 
 ## 📄 Documentación
 
-La presentación completa del laboratorio — arquitectura, configuración paso a paso y las tres etapas de ataque con evidencia — está en la carpeta [`/docs`](./docs).
+La presentación completa del laboratorio — arquitectura, configuración paso a paso y las tres etapas de ataque con evidencia — está disponible en [**este PDF**](./UPC-PRE-202620-1ACB0025-7629-PRESENTACION-TB1-Grupo3%20.pdf).
 
 ## ⚠️ Aviso
 
